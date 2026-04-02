@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.env
+
+# Build outputs
+dist/
+build/
+*.tar.gz
+*.mv
+*.mvsm
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Move build artifacts (ВАЖНО!)
+move/build/
+territory_v2/build/
+**/build/
+
+# Misc
+*.tmp
+*.swp

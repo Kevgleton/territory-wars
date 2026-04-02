@@ -1,0 +1,9 @@
+[package]
+name = "territory"
+version = "1.0.0"
+
+[dependencies]
+InitiaStdlib = { git = "https://github.com/initia-labs/movevm.git", subdir = "precompile/modules/initia_stdlib", rev = "main" }
+
+[addresses]
+territory = "0x18C0E6778E9741C801FDFB9C216C1ED68CD27A53"
